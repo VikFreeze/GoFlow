@@ -21,3 +21,6 @@
 
 # Local TLS cert drop dir (compose mounts it; contents are secrets)
 certs/
+
+# Local runtime config with real infra + admin hash (never commit)
+config/

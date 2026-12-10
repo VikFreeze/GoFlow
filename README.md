@@ -48,7 +48,7 @@ export GOFLOW_ADMIN_PASSWORD='pick-a-strong-password'
 ./goflow \
   --listen-http 127.0.0.1:8080 \
   --listen-https 127.0.0.1:8443 \
-  --config-dir ./goflow \
+  --config-dir ./config \
   --log-level info
 ```
 

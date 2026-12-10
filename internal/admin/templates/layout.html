@@ -78,14 +78,9 @@ button.danger { background: var(--err); }
   <div class="right">
     <button class="secondary" onclick="document.getElementById('reload-form').submit()">Reload</button>
     <form id="reload-form" method="post" action="/admin/reload" style="display:none"></form>
-    <a href="/admin/logout" onmouseover="confirmLogout()" class="btn secondary" id="logout" style="border:1px solid var(--border);padding:0.35rem 0.75rem;display:inline-block">Sign out</a>
+    <form method="post" action="/admin/logout" onsubmit="return confirm('Sign out?')" style="display:inline" id="logout">
+      <button type="submit" class="btn secondary" style="border:1px solid var(--border);padding:0.35rem 0.75rem">Sign out</button>
+    </form>
   </div>
 </div>
-<script>
-function confirmLogout() {
-  var f = document.createElement('form');
-  f.method = 'post'; f.action = '/admin/logout';
-  document.body.appendChild(f); f.submit();
-}
-</script>
 {{end}}
